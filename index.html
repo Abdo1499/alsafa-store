@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>شركة الصفا للتكييف والأجهزة الكهربائية | أفضل الأسعار في مصر</title>
-  <meta name="description" content="شركة الصفا للتكييف والأجهزة الكهربائية في مصر. أحدث تكييفات كاريير وشارب وتورنيدو وثلاجات وغسالات وشاشات بضمان الوكيل المعتمد وتوصيل وتركيب سريع." />
+  <meta name="description" content="شركة الصفا — وكيل معتمد لتكييفات كاريير وميديا فقط (توريد وتركيب)، وبيع الأجهزة الكهربائية الأصلية كاش بأفضل الأسعار في مصر." />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -83,7 +83,7 @@
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2">
         <span class="inline-flex items-center gap-1 bg-accent text-white text-[11px] font-bold px-2 py-0.5 rounded-full">جديد</span>
-        <span>توصيل وتركيب معتمد خلال 24 ساعة | أفضل أسعار الكاش في مصر</span>
+        <span>توريد وتركيب للتكييفات (كاريير وميديا) | بيع الأجهزة الكهربائية كاش فقط</span>
       </div>
       <div class="hidden sm:flex items-center gap-4 text-slate-300 text-xs">
         <span class="flex items-center gap-1">
@@ -124,6 +124,12 @@
 
       <!-- Actions -->
       <div class="flex items-center gap-2">
+        <button id="openCartBtn" type="button" aria-label="فتح سلة الطلبات"
+                class="relative inline-flex items-center gap-1.5 bg-accent hover:bg-accent-hover text-white text-sm font-bold px-3.5 py-2 rounded-xl transition-colors shadow-sm">
+          <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">السلة</span>
+          <span id="cartCountBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-navy text-white text-[11px] font-black">0</span>
+        </button>
         <a id="headerWhatsappBtn" href="https://wa.me/201099718748" target="_blank" rel="noopener noreferrer"
            class="hidden sm:inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white text-sm font-bold px-4 py-2 rounded-xl transition-colors shadow-sm">
           <i data-lucide="message-circle" class="w-4 h-4"></i>
@@ -161,13 +167,13 @@
         <div class="max-w-2xl">
           <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full mb-5">
             <span class="w-2 h-2 rounded-full bg-accent"></span>
-            <span>موزع معتمد لأكبر ماركات التكييف والأجهزة في مصر</span>
+            <span>وكيل معتمد لتكييفات كاريير وميديا فقط</span>
           </div>
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight sm:leading-[1.2] mb-5">
             برودة صيف مثالية وأجهزة منزلية أصلية من <span class="text-accent">شركة الصفا</span>
           </h1>
           <p class="text-slate-200 text-base sm:text-lg leading-relaxed mb-8 max-w-xl">
-            اطلب تكييفك أو جهازك الكهربائي بأفضل سعر كاش في مصر مع ضمان الوكيل الرسمي، توصيل وتركيب فني سريع، ودعم فني مستمر بعد البيع.
+            وكيل معتمد لتكييفات كاريير وميديا فقط — توريد وتركيب فني للتكييفات، وبيع الأجهزة الكهربائية الأصلية (بدون تركيب) بأفضل أسعار الكاش في مصر.
           </p>
           <div class="flex flex-wrap items-center gap-3">
             <a href="#products"
@@ -190,7 +196,7 @@
             </div>
             <div>
               <div class="text-xl sm:text-2xl font-black text-accent">24 ساعة</div>
-              <div class="text-xs sm:text-sm text-slate-300">توصيل وتركيب سريع</div>
+              <div class="text-xs sm:text-sm text-slate-300">توريد وتركيب التكييفات</div>
             </div>
             <div>
               <div class="text-xl sm:text-2xl font-black text-white">100%</div>
@@ -204,12 +210,10 @@
 
   <!-- Brands Strip -->
   <section class="bg-white border-b border-slate-200 py-5">
-    <div id="brandsStrip" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center gap-6 sm:gap-12 text-slate-400">
-      <button type="button" data-quick-brand="كاريير" class="brand-quick-btn font-black text-lg sm:text-xl tracking-wide hover:text-navy transition-colors">CARRIER</button>
-      <button type="button" data-quick-brand="شارب" class="brand-quick-btn font-black text-lg sm:text-xl tracking-wide hover:text-navy transition-colors">SHARP</button>
-      <button type="button" data-quick-brand="تورنيدو" class="brand-quick-btn font-black text-lg sm:text-xl tracking-wide hover:text-navy transition-colors">TORNADO</button>
-      <button type="button" data-quick-brand="إل جي" class="brand-quick-btn font-black text-lg sm:text-xl tracking-wide hover:text-navy transition-colors">LG</button>
-      <button type="button" data-quick-brand="سامسونج" class="brand-quick-btn font-black text-lg sm:text-xl tracking-wide hover:text-navy transition-colors">SAMSUNG</button>
+    <div id="brandsStrip" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-center gap-6 sm:gap-12 text-slate-500">
+      <span class="text-xs sm:text-sm font-bold text-slate-400">وكيل معتمد فقط لـ:</span>
+      <button type="button" data-quick-brand="كاريير" class="brand-quick-btn font-black text-xl sm:text-2xl tracking-wide text-navy hover:text-accent transition-colors">CARRIER • كاريير</button>
+      <button type="button" data-quick-brand="ميديا" class="brand-quick-btn font-black text-xl sm:text-2xl tracking-wide text-navy hover:text-accent transition-colors">MIDEA • ميديا</button>
     </div>
   </section>
 
@@ -235,7 +239,7 @@
           <!-- Search Input -->
           <div class="md:col-span-6 relative">
             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-            <input id="searchInput" type="text" placeholder="ابحث باسم الجهاز أو الموديل (مثال: كاريير، انفرتر، 1.5 حصان)..."
+            <input id="searchInput" type="text" placeholder="ابحث باسم الجهاز أو الموديل (مثال: كاريير، ميديا، انفرتر، 1.5 حصان)..."
                    class="w-full pr-10 pl-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 text-sm transition-all" />
           </div>
 
@@ -322,8 +326,8 @@
           <div class="w-12 h-12 rounded-xl bg-accent/20 text-accent flex items-center justify-center mb-4">
             <i data-lucide="wrench" class="w-6 h-6"></i>
           </div>
-          <h3 class="font-bold text-lg mb-2">تركيب احترافي معتمد</h3>
-          <p class="text-slate-300 text-sm leading-relaxed">فريق فني متخصص للتركيب والتشغيل القياسي مع فحص كامل لوصلات الفريون والكهرباء.</p>
+          <h3 class="font-bold text-lg mb-2">تركيب معتمد للتكييفات فقط</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">فريق فني متخصص لتوريد وتركيب التكييفات فقط. الأجهزة الكهربائية متاحة للبيع فقط بدون خدمة تركيب.</p>
         </div>
 
         <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-colors">
@@ -363,14 +367,14 @@
 
         <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
           <div class="w-11 h-11 rounded-xl bg-orange-50 text-accent flex items-center justify-center font-black text-lg mb-4">2</div>
-          <h3 class="font-bold text-navy text-lg mb-2">أكد طلبك عبر واتساب</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">اضغط «اطلب عبر واتساب» فتصلنا رسالة جاهزة باسم الجهاز والموديل والسعر لتأكيد التوافر فورًا.</p>
+          <h3 class="font-bold text-navy text-lg mb-2">أضف للسلة وسجّل بياناتك</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">أضف الأجهزة للسلة، ثم اختر المحافظة والعنوان ورقم الموبايل ليُرسل طلبك كاملًا إلى واتساب الشركة.</p>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
           <div class="w-11 h-11 rounded-xl bg-green-50 text-whatsapp flex items-center justify-center font-black text-lg mb-4">3</div>
           <h3 class="font-bold text-navy text-lg mb-2">استلم بضمان الوكيل</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">يتم التوصيل والتركيب المعتمد وتستلم جهازك مختومًا مع الفاتورة وشهادة الضمان الرسمية.</p>
+          <p class="text-sm text-slate-600 leading-relaxed">للتكييفات: توريد وتركيب فني معتمد. للأجهزة الكهربائية: بيع وتوصيل فقط مع الفاتورة وشهادة الضمان الرسمية.</p>
         </div>
       </div>
 
@@ -425,7 +429,7 @@
             <div class="font-black text-lg">شركة الصفا</div>
           </div>
           <p class="text-slate-400 text-sm leading-relaxed">
-            شركة متخصصة في بيع وتوريد وتركيب التكييفات والأجهزة الكهربائية الأصلية في مصر بأفضل أسعار الكاش وخدمة ما بعد البيع.
+            وكيل معتمد لتكييفات كاريير وميديا فقط (توريد وتركيب)، وبيع الأجهزة الكهربائية الأصلية (بدون تركيب) بأفضل أسعار الكاش في مصر.
           </p>
         </div>
 
@@ -504,14 +508,187 @@
         </div>
 
         <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-2.5">
+          <button id="modalBuyNowBtn" type="button"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-white font-bold py-3 px-4 rounded-xl transition-colors">
+            <i data-lucide="zap" class="w-5 h-5"></i>
+            <span>اشترِ الآن</span>
+          </button>
+          <button id="modalAddToCartBtn" type="button"
+                  class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-bold py-3 px-4 rounded-xl transition-colors">
+            <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+            <span>أضف للسلة</span>
+          </button>
           <a id="modalWhatsappBtn" href="https://wa.me/201099718748" target="_blank" rel="noopener noreferrer"
-             class="flex-1 inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white font-bold py-3 px-4 rounded-xl transition-colors">
+             class="hidden inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover text-white font-bold py-3 px-4 rounded-xl transition-colors">
             <i data-lucide="message-circle" class="w-5 h-5"></i>
-            <span id="modalWhatsappText">اطلب الآن عبر واتساب</span>
+            <span id="modalWhatsappText">اسأل عن التوافر</span>
           </a>
-          <button id="modalCloseFooterBtn" type="button"
-                  class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy font-bold py-3 px-5 rounded-xl transition-colors">
-            إغلاق
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Slide-over Drawer -->
+  <div id="cartOverlay" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex justify-start" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <div id="cartPanel" class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col animate-fade-in">
+      <!-- Drawer Header -->
+      <div class="px-5 py-4 bg-navy text-white flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-accent flex items-center justify-center">
+            <i data-lucide="shopping-cart" class="w-5 h-5 text-white"></i>
+          </div>
+          <div>
+            <h3 id="cartDrawerTitle" class="font-black text-base leading-tight">سلة الطلبات</h3>
+            <p id="cartDrawerSubtitle" class="text-[11px] text-slate-300">أضف أجهزتك وأكمل بيانات التوصيل</p>
+          </div>
+        </div>
+        <button id="closeCartBtn" type="button" aria-label="إغلاق السلة"
+                class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Step Indicator -->
+      <div class="px-5 py-2.5 bg-slate-50 border-b border-slate-200 flex items-center gap-2 text-xs font-bold shrink-0">
+        <span id="step1Indicator" class="flex items-center gap-1.5 text-navy">
+          <span class="w-5 h-5 rounded-full bg-navy text-white flex items-center justify-center text-[11px]">1</span>
+          المنتجات
+        </span>
+        <span class="flex-1 h-px bg-slate-300"></span>
+        <span id="step2Indicator" class="flex items-center gap-1.5 text-slate-400">
+          <span class="w-5 h-5 rounded-full bg-slate-200 text-slate-500 flex items-center justify-center text-[11px]">2</span>
+          بيانات العميل والتوصيل
+        </span>
+      </div>
+
+      <!-- Step 1: Cart Items View -->
+      <div id="cartStepItems" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+
+      <!-- Step 2: Checkout Form View -->
+      <form id="checkoutForm" class="hidden flex-1 overflow-y-auto p-5 space-y-4">
+        <div id="checkoutError" class="hidden bg-red-50 border border-red-200 text-red-700 text-xs font-bold px-3.5 py-2.5 rounded-xl"></div>
+
+        <div>
+          <label for="custName" class="block text-xs font-bold text-navy mb-1.5">الاسم بالكامل <span class="text-red-500">*</span></label>
+          <input id="custName" type="text" required placeholder="مثال: أحمد محمد علي"
+                 class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-accent focus:outline-none text-sm" />
+        </div>
+
+        <div>
+          <label for="custPhone" class="block text-xs font-bold text-navy mb-1.5">رقم الموبايل <span class="text-red-500">*</span></label>
+          <input id="custPhone" type="tel" required placeholder="مثال: 01012345678" dir="ltr"
+                 class="w-full text-right px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-accent focus:outline-none text-sm" />
+        </div>
+
+        <div>
+          <label for="custGov" class="block text-xs font-bold text-navy mb-1.5">المحافظة <span class="text-red-500">*</span></label>
+          <select id="custGov" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-accent focus:outline-none text-sm font-semibold text-slate-800">
+            <option value="">اختر المحافظة...</option>
+            <option value="القاهرة">القاهرة</option>
+            <option value="الجيزة">الجيزة</option>
+            <option value="الإسكندرية">الإسكندرية</option>
+            <option value="القليوبية">القليوبية</option>
+            <option value="الشرقية">الشرقية</option>
+            <option value="الدقهلية">الدقهلية</option>
+            <option value="البحيرة">البحيرة</option>
+            <option value="الغربية">الغربية</option>
+            <option value="المنوفية">المنوفية</option>
+            <option value="كفر الشيخ">كفر الشيخ</option>
+            <option value="دمياط">دمياط</option>
+            <option value="بورسعيد">بورسعيد</option>
+            <option value="الإسماعيلية">الإسماعيلية</option>
+            <option value="السويس">السويس</option>
+            <option value="الفيوم">الفيوم</option>
+            <option value="بني سويف">بني سويف</option>
+            <option value="المنيا">المنيا</option>
+            <option value="أسيوط">أسيوط</option>
+            <option value="سوهاج">سوهاج</option>
+            <option value="قنا">قنا</option>
+            <option value="الأقصر">الأقصر</option>
+            <option value="أسوان">أسوان</option>
+            <option value="البحر الأحمر">البحر الأحمر</option>
+            <option value="الوادي الجديد">الوادي الجديد</option>
+            <option value="مطروح">مطروح</option>
+            <option value="شمال سيناء">شمال سيناء</option>
+            <option value="جنوب سيناء">جنوب سيناء</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="custAddress" class="block text-xs font-bold text-navy mb-1.5">العنوان بالتفصيل <span class="text-red-500">*</span></label>
+          <textarea id="custAddress" rows="2" required placeholder="المنطقة، الشارع، رقم العمارة، الدور، الشقة، علامة مميزة..."
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-accent focus:outline-none text-sm resize-none"></textarea>
+        </div>
+
+        <div>
+          <label for="custNotes" class="block text-xs font-bold text-navy mb-1.5">ملاحظات إضافية (اختياري)</label>
+          <input id="custNotes" type="text" placeholder="مثال: موعد التوصيل المناسب أو استفسار عن التركيب"
+                 class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-accent focus:outline-none text-sm" />
+        </div>
+
+        <div class="bg-blue-50 border border-blue-100 rounded-xl p-3 text-xs text-navy leading-relaxed">
+          <strong>طريقة الدفع:</strong> كاش عند الاستلام / التنفيذ.<br />
+          بمجرد الضغط على «تأكيد الطلب» يتم تسجيل طلبك مباشرة، وسنتواصل معك لتأكيد موعد التوصيل أو التركيب.
+        </div>
+
+        <div id="checkoutOrderSummary" class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs space-y-1.5"></div>
+      </form>
+
+      <!-- Step 3: Order Confirmed View -->
+      <div id="cartStepSuccess" class="hidden flex-1 overflow-y-auto p-6 flex flex-col items-center justify-center text-center space-y-4">
+        <div class="w-16 h-16 rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+          <i data-lucide="check-circle-2" class="w-10 h-10"></i>
+        </div>
+        <div>
+          <div id="successOrderNumber" class="inline-block bg-slate-100 text-navy font-mono font-bold text-xs px-3 py-1 rounded-full mb-2"></div>
+          <h4 class="text-xl font-black text-navy mb-1">تم تسجيل طلبك بنجاح!</h4>
+          <p id="successOrderSubtitle" class="text-sm text-slate-600 leading-relaxed">
+            شكرًا لتعاملك مع شركة الصفا. سيتم التواصل معك قريبًا على رقم الموبايل المسجل لتأكيد التوصيل.
+          </p>
+        </div>
+        <div id="successOrderBox" class="w-full text-right bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-700 space-y-1.5"></div>
+        <div class="w-full space-y-2 pt-2">
+          <button id="successContinueBtn" type="button"
+                  class="w-full bg-navy hover:bg-navy-light text-white font-bold py-3 px-4 rounded-xl transition-colors">
+            العودة لتصفح المنتجات
+          </button>
+          <a id="successOptionalWaBtn" href="https://wa.me/201099718748" target="_blank" rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold py-2.5 px-4 rounded-xl text-xs transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4 text-whatsapp"></i>
+            <span>للاستفسار السريع عبر واتساب (اختياري)</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Drawer Footer -->
+      <div id="cartDrawerFooter" class="p-4 border-t border-slate-200 bg-white space-y-3 shrink-0">
+        <div class="flex items-center justify-between text-sm">
+          <span class="font-bold text-slate-600">الإجمالي التقديري (كاش):</span>
+          <span id="cartTotalPrice" class="text-lg font-black text-navy">0 ج.م</span>
+        </div>
+
+        <div id="cartFooterStep1" class="flex items-center gap-2">
+          <button id="goToCheckoutBtn" type="button"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold py-3 px-4 rounded-xl transition-colors">
+            <span>إتمام الطلب</span>
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          </button>
+          <button id="clearCartBtn" type="button" title="تفريغ السلة" aria-label="تفريغ السلة"
+                  class="w-11 h-11 rounded-xl border border-slate-200 hover:border-red-300 hover:bg-red-50 text-slate-500 hover:text-red-600 flex items-center justify-center transition-colors">
+            <i data-lucide="trash-2" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div id="cartFooterStep2" class="hidden flex items-center gap-2">
+          <button id="backToCartBtn" type="button"
+                  class="px-4 py-3 rounded-xl border border-slate-200 hover:bg-slate-100 text-navy font-bold text-sm transition-colors">
+            رجوع
+          </button>
+          <button id="submitOrderBtn" type="submit" form="checkoutForm"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover disabled:bg-slate-400 text-white font-bold py-3 px-4 rounded-xl transition-colors shadow-sm">
+            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            <span id="submitOrderText">تأكيد الطلب الآن</span>
           </button>
         </div>
       </div>
@@ -534,7 +711,9 @@
 
       // الصق رابط CSV المنشور من Google Sheets هنا بين علامتي التنصيص:
       // مثال: 'https://docs.google.com/spreadsheets/d/e/XXXX/pub?output=csv'
-      googleSheetCsvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSeEXQGAglEt4QOeHxBQL6iDR68Wm9m_uYHiPC8Dk0gsUY2Za12Wg0SAEcYbw20WVhEdK69kozcTk6e/pub?output=csv'
+      googleSheetCsvUrl: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSeEXQGAglEt4QOeHxBQL6iDR68Wm9m_uYHiPC8Dk0gsUY2Za12Wg0SAEcYbw20WVhEdK69kozcTk6e/pub?output=csv',
+      // رابط استقبال الطلبات التلقائي في الخلفية (Google Apps Script أو Formspree أو Web3Forms — مجاني)
+      orderEndpointUrl: 'https://script.google.com/macros/s/AKfycbwP2KzebB1VkPHVju75TEFSw80RlX98ipESRWAeQ1Au9ObWUxK6QCe16kYHYvhGYBSi/exec'
     };
 
     // صور افتراضية تُستخدم تلقائيًا إذا تُرك عمود رابط_الصورة فارغًا في جوجل شيت
@@ -564,7 +743,7 @@
         badge: 'الأكثر مبيعًا',
         status: 'متوفر',
         image: IMG_AC,
-        specs: ['قدرة 1.5 حصان (تغطي حتى 12 م²)', 'تبريد سريع وهادئ', 'توزيع هواء أوتوماتيكي', 'ضمان الوكيل المعتمد']
+        specs: ['قدرة 1.5 حصان (تغطي حتى 12 م²)', 'تبريد سريع وهادئ', 'توريد وتركيب فني', 'ضمان الوكيل المعتمد']
       },
       {
         id: 'carrier-xcool-inv-15ch',
@@ -577,7 +756,7 @@
         badge: 'موفر للطاقة',
         status: 'متوفر',
         image: IMG_AC,
-        specs: ['تقنية انفرتر لتوفير الكهرباء', 'بارد وساخن طوال العام', 'ضاغط استوائي يتحمل الحرارة العالية', 'فلاتر لتنقية الهواء']
+        specs: ['تقنية انفرتر لتوفير الكهرباء', 'بارد وساخن طوال العام', 'توريد وتركيب فني', 'فلاتر لتنقية الهواء']
       },
       {
         id: 'carrier-optimax-225ch',
@@ -590,124 +769,46 @@
         badge: 'خصم قوي',
         status: 'متوفر',
         image: IMG_AC,
-        specs: ['قدرة 2.25 حصان (حتى 18 م²)', 'بارد وساخن', 'خاصية التنظيف الذاتي', 'تشغيل هادئ وموفر']
+        specs: ['قدرة 2.25 حصان (حتى 18 م²)', 'بارد وساخن', 'خاصية التنظيف الذاتي', 'توريد وتركيب فني']
       },
       {
-        id: 'sharp-15c-fast',
-        name: 'تكييف شارب 1.5 حصان بارد تبريد سريع',
-        model: 'AH-A12ZSE',
+        id: 'midea-mission-15c',
+        name: 'تكييف ميديا ميشن برو 1.5 حصان بارد فقط',
+        model: 'MSC1T-12CR',
         category: 'تكييفات',
-        brand: 'شارب',
-        price: 25935,
+        brand: 'ميديا',
+        price: 23430,
         oldPrice: null,
-        badge: 'ضمان العربي',
+        badge: 'وكيل معتمد',
         status: 'متوفر',
         image: IMG_AC,
-        specs: ['خاصية التبريد فائق السرعة', 'فريون R410a صديق للبيئة', 'مؤقت تشغيل وإيقاف ذكي', 'ضمان العربي جروب']
+        specs: ['قدرة 1.5 حصان تبريد سريع', 'تشغيل هادئ واقتصادي', 'توريد وتركيب فني', 'ضمان الوكيل المعتمد']
       },
       {
-        id: 'sharp-inv-plasma-15ch',
-        name: 'تكييف شارب 1.5 حصان انفرتر ديجيتال بلازما بارد ساخن',
-        model: 'AY-XP12BME',
+        id: 'midea-mission-15ch',
+        name: 'تكييف ميديا ميشن برو 1.5 حصان بارد ساخن',
+        model: 'MSC1T-12HR-NF',
         category: 'تكييفات',
-        brand: 'شارب',
-        price: 35625,
+        brand: 'ميديا',
+        price: 25435,
         oldPrice: null,
-        badge: 'بلازما كلاستر',
-        status: 'خلص',
-        image: IMG_AC,
-        specs: ['تكنولوجيا بلازما كلاستر', 'موفر للطاقة (انفرتر)', 'شاشة ديجيتال لدرجة الحرارة', 'بارد وساخن']
-      },
-      {
-        id: 'tornado-15c-fast',
-        name: 'تكييف تورنيدو 1.5 حصان بارد تبريد سريع',
-        model: 'TH-C12BEE',
-        category: 'تكييفات',
-        brand: 'تورنيدو',
-        price: 23140,
-        oldPrice: null,
-        badge: 'سعر اقتصادي',
+        badge: 'بارد ساخن',
         status: 'متوفر',
         image: IMG_AC,
-        specs: ['قيمة ممتازة مقابل السعر', 'خاصية التبريد السريع Turbo', 'إعادة تشغيل تلقائي', 'ضمان العربي جروب']
+        specs: ['تبريد وتدفئة طوال العام', 'فلاتر عالية الكفاءة', 'توريد وتركيب فني', 'ضمان الوكيل المعتمد']
       },
       {
-        id: 'tornado-inv-15ch',
-        name: 'تكييف تورنيدو 1.5 حصان انفرتر ديجيتال بارد ساخن',
-        model: 'TY-LX12CHE',
+        id: 'midea-inv-15ch',
+        name: 'تكييف ميديا ميشن انفرتر 1.5 حصان بارد ساخن',
+        model: 'MIDEA-INV-15HR',
         category: 'تكييفات',
-        brand: 'تورنيدو',
-        price: 31949,
+        brand: 'ميديا',
+        price: 30500,
         oldPrice: null,
         badge: 'انفرتر',
-        status: 'متوفر',
+        status: 'خلص',
         image: IMG_AC,
-        specs: ['تقنية الانفرتر الموفرة', 'بارد وساخن', 'شاشة عرض ديجيتال', 'فلاتر مضادة للبكتيريا']
-      },
-      {
-        id: 'sharp-fridge-16',
-        name: 'ثلاجة شارب 16 قدم ديجيتال انفرتر نوفروست',
-        model: '16-FT-INV',
-        category: 'ثلاجات',
-        brand: 'شارب',
-        price: 36920,
-        oldPrice: 43399,
-        badge: 'عرض خاص',
-        status: 'متوفر',
-        image: IMG_FRIDGE,
-        specs: ['سعة عملية 16 قدم', 'نوفروست مانعة لتكوّن الثلج', 'موتور انفرتر موفر للكهرباء', 'أرفف زجاجية شديدة التحمل']
-      },
-      {
-        id: 'sharp-fridge-538',
-        name: 'ثلاجة شارب ديجيتال انفرتر نوفروست 538 لتر استانلس',
-        model: 'SJ-PV69G-DST',
-        category: 'ثلاجات',
-        brand: 'شارب',
-        price: 55399,
-        oldPrice: null,
-        badge: 'عائلية فاخرة',
-        status: 'متوفر',
-        image: IMG_FRIDGE,
-        specs: ['سعة كبيرة 538 لتر', 'لون استانلس غامق أنيق', 'لوحة تحكم ديجيتال خارجية', 'تنقية الروائح بتقنية البلازما']
-      },
-      {
-        id: 'lg-washer-8kg',
-        name: 'غسالة إل جي تحميل أمامي 8 كيلو انفرتر',
-        model: 'F4Y2TYGYP',
-        category: 'غسالات',
-        brand: 'إل جي',
-        price: 25555,
-        oldPrice: 26999,
-        badge: 'الأكثر طلبًا',
-        status: 'متوفر',
-        image: IMG_WASHER,
-        specs: ['سعة 8 كجم — 1400 لفة/دقيقة', 'موتور دفع مباشر Direct Drive', 'لون فضي بلاتيني', 'ضمان 10 سنوات على الموتور']
-      },
-      {
-        id: 'lg-washer-9kg',
-        name: 'غسالة إل جي تحميل أمامي 9 كيلو انفرتر فضي',
-        model: 'F4Y2VYGYP',
-        category: 'غسالات',
-        brand: 'إل جي',
-        price: 27699,
-        oldPrice: 36949,
-        badge: 'خصم 25%',
-        status: 'متوفر',
-        image: IMG_WASHER,
-        specs: ['سعة كبيرة 9 كجم للعائلات', 'تقنية العناية بالملابس', 'برامج غسيل سريعة وبخار', 'موفر للماء والطاقة']
-      },
-      {
-        id: 'samsung-tv-43',
-        name: 'تلفزيون سامسونج سمارت 43 بوصة عالي الدقة',
-        model: 'UA43F6000FUXEG',
-        category: 'شاشات',
-        brand: 'سامسونج',
-        price: 14600,
-        oldPrice: 15500,
-        badge: 'سمارت',
-        status: 'متوفر',
-        image: IMG_TV,
-        specs: ['شاشة 43 بوصة بحواف نحيفة', 'رسيفر داخلي مدمج', 'نظام ذكي للتطبيقات والبث', 'ألوان واضحة وزوايا رؤية واسعة']
+        specs: ['تقنية الانفرتر الموفرة للكهرباء', 'بارد وساخن', 'توريد وتركيب فني', 'ضمان الوكيل المعتمد']
       }
     ];
 
@@ -818,7 +919,7 @@
         const specsRaw = idxSpecs !== -1 && r[idxSpecs] ? r[idxSpecs].trim() : '';
         const specs = specsRaw
           ? specsRaw.split(/[|؛;]/).map(s => s.trim()).filter(Boolean)
-          : ['ضمان الوكيل المعتمد', 'توصيل وتركيب سريع'];
+          : (String(category).includes('تكييف') ? ['ضمان الوكيل المعتمد', 'توريد وتركيب فني للتكييف'] : ['ضمان الوكيل المعتمد', 'بيع وتوريد فقط (بدون تركيب)']);
 
         mapped.push({
           id: `sheet-${i}`,
@@ -894,7 +995,9 @@
       if (isOutOfStock(product.status)) {
         return `مرحبًا ${STORE_CONFIG.companyName}،\nلاحظت أن المنتج التالي غير متوفر حاليًا:\n- الجهاز: ${product.name}${modelLine}\nهل يمكن إبلاغي عند توفره مرة أخرى أو ترشيح بديل مناسب؟`;
       }
-      return `مرحبًا ${STORE_CONFIG.companyName}،\nأرغب في طلب المنتج التالي (كاش):\n- الجهاز: ${product.name}${modelLine}\n- السعر المعروض: ${formatEGP(product.price)}\nيرجى تأكيد التوافر وتفاصيل التوصيل والتركيب.`;
+      const isAC = String(product.category || '').includes('تكييف');
+      const serviceNote = isAC ? 'وتفاصيل التوريد والتركيب' : 'وتفاصيل البيع والتوصيل';
+      return `مرحبًا ${STORE_CONFIG.companyName}،\nأرغب في طلب المنتج التالي (كاش):\n- الجهاز: ${product.name}${modelLine}\n- السعر المعروض: ${formatEGP(product.price)}\nيرجى تأكيد التوافر ${serviceNote}.`;
     }
 
     function showToast(text) {
@@ -1038,16 +1141,32 @@
                   ${outOfStock ? `<span class="text-[11px] font-bold text-red-600">نفذ مؤقتًا</span>` : `<span class="text-[11px] font-bold text-green-700 bg-green-50 px-2 py-0.5 rounded-md">متوفر كاش</span>`}
                 </div>
 
-                <div class="flex items-center gap-2">
-                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer"
-                     class="flex-1 inline-flex items-center justify-center gap-1.5 ${outOfStock ? 'bg-slate-700 hover:bg-navy' : 'bg-whatsapp hover:bg-whatsapp-hover'} text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-xl transition-colors">
-                    <i data-lucide="message-circle" class="w-4 h-4"></i>
-                    <span>${outOfStock ? 'اسأل عند التوافر' : 'اطلب عبر واتساب'}</span>
-                  </a>
-                  <button type="button" data-open-modal="${p.id}" title="عرض التفاصيل" aria-label="عرض تفاصيل ${p.name}"
-                          class="w-10 h-10 shrink-0 rounded-xl border border-slate-200 hover:border-navy hover:bg-slate-100 text-navy flex items-center justify-center transition-colors">
-                    <i data-lucide="eye" class="w-4 h-4"></i>
-                  </button>
+                <div class="space-y-2">
+                  ${outOfStock
+                    ? `<div class="flex items-center gap-2">
+                         <a href="${waUrl}" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 inline-flex items-center justify-center gap-1.5 bg-slate-700 hover:bg-navy text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-xl transition-colors">
+                           <i data-lucide="message-circle" class="w-4 h-4"></i>
+                           <span>اسأل عند التوافر</span>
+                         </a>
+                         <button type="button" data-open-modal="${p.id}" title="عرض التفاصيل" aria-label="عرض تفاصيل ${p.name}"
+                                 class="w-10 h-10 shrink-0 rounded-xl border border-slate-200 hover:border-navy hover:bg-slate-100 text-navy flex items-center justify-center transition-colors">
+                           <i data-lucide="eye" class="w-4 h-4"></i>
+                         </button>
+                       </div>`
+                    : `<div class="flex items-center gap-2">
+                         <button type="button" data-buy-now="${p.id}"
+                                 class="flex-1 inline-flex items-center justify-center gap-1.5 bg-accent hover:bg-accent-hover text-white text-xs sm:text-sm font-bold py-2.5 px-3 rounded-xl transition-colors shadow-sm">
+                           <i data-lucide="zap" class="w-4 h-4"></i>
+                           <span>اشترِ الآن</span>
+                         </button>
+                         <button type="button" data-add-cart="${p.id}" title="أضف للسلة" aria-label="أضف ${p.name} للسلة"
+                                 class="inline-flex items-center justify-center gap-1 bg-navy hover:bg-navy-light text-white text-xs font-bold py-2.5 px-3 rounded-xl transition-colors">
+                           <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                           <span>أضف للسلة</span>
+                         </button>
+                       </div>`
+                  }
                 </div>
               </div>
             </div>
@@ -1110,7 +1229,12 @@
       const waBtn = document.getElementById('modalWhatsappBtn');
       waBtn.href = buildWhatsappUrl(buildProductWhatsappMessage(p));
       waBtn.className = `flex-1 inline-flex items-center justify-center gap-2 ${outOfStock ? 'bg-slate-700 hover:bg-navy' : 'bg-whatsapp hover:bg-whatsapp-hover'} text-white font-bold py-3 px-4 rounded-xl transition-colors`;
-      document.getElementById('modalWhatsappText').textContent = outOfStock ? 'اسأل عن موعد التوافر على واتساب' : 'اطلب الآن عبر واتساب';
+      document.getElementById('modalWhatsappText').textContent = outOfStock ? 'اسأل عن التوافر' : 'واتساب سريع';
+      const modalBuyBtn = document.getElementById('modalBuyNowBtn');
+      const modalCartBtn = document.getElementById('modalAddToCartBtn');
+      if (modalBuyBtn) modalBuyBtn.classList.toggle('hidden', outOfStock);
+      if (modalCartBtn) modalCartBtn.classList.toggle('hidden', outOfStock);
+      waBtn.classList.toggle('hidden', !outOfStock);
 
       document.getElementById('productModal').classList.remove('hidden');
       document.body.classList.add('overflow-hidden');
@@ -1122,11 +1246,260 @@
       document.body.classList.remove('overflow-hidden');
     }
 
+
+    // =========================================================
+    // إدارة سلة الطلبات وإتمام الطلب عبر واتساب
+    // =========================================================
+    const CART_STORAGE_KEY = 'alsafa_cart_v1';
+    let cart = [];
+
+    try {
+      const saved = localStorage.getItem(CART_STORAGE_KEY);
+      if (saved) cart = JSON.parse(saved);
+      if (!Array.isArray(cart)) cart = [];
+    } catch (e) {
+      cart = [];
+    }
+
+    function saveCart() {
+      try {
+        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+      } catch (e) {}
+    }
+
+    function getCartCount() {
+      return cart.reduce((sum, item) => sum + (Number(item.qty) || 0), 0);
+    }
+
+    function getCartTotal() {
+      return cart.reduce((sum, item) => sum + ((Number(item.price) || 0) * (Number(item.qty) || 0)), 0);
+    }
+
+    function addToCart(productId) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p || isOutOfStock(p.status)) return;
+
+      const key = p.model ? `${p.name}|${p.model}` : p.name;
+      const existing = cart.find(i => i.key === key);
+      if (existing) {
+        existing.qty += 1;
+        existing.price = p.price;
+      } else {
+        cart.push({
+          key,
+          id: p.id,
+          name: p.name,
+          model: p.model || '',
+          category: p.category || '',
+          brand: p.brand || '',
+          price: p.price,
+          image: p.image,
+          qty: 1
+        });
+      }
+      saveCart();
+      renderCart();
+      showToast(`تمت إضافة "${p.name}" إلى السلة`);
+    }
+
+    function changeCartQty(key, delta) {
+      const idx = cart.findIndex(i => i.key === key);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCart();
+      renderCart();
+    }
+
+    function removeFromCart(key) {
+      cart = cart.filter(i => i.key !== key);
+      saveCart();
+      renderCart();
+    }
+
+    function clearCart() {
+      cart = [];
+      saveCart();
+      renderCart();
+      setCartStep(1);
+    }
+
+    function setCartStep(step) {
+      const step1View = document.getElementById('cartStepItems');
+      const step2View = document.getElementById('checkoutForm');
+      const step3View = document.getElementById('cartStepSuccess');
+      const footerWrap = document.getElementById('cartDrawerFooter');
+      const footer1 = document.getElementById('cartFooterStep1');
+      const footer2 = document.getElementById('cartFooterStep2');
+      const ind1 = document.getElementById('step1Indicator');
+      const ind2 = document.getElementById('step2Indicator');
+      const subtitle = document.getElementById('cartDrawerSubtitle');
+      const errBox = document.getElementById('checkoutError');
+
+      if (errBox) errBox.classList.add('hidden');
+      step1View.classList.add('hidden');
+      step2View.classList.add('hidden');
+      step3View.classList.add('hidden');
+      footer1.classList.add('hidden');
+      footer2.classList.add('hidden');
+
+      if (step === 3) {
+        step3View.classList.remove('hidden');
+        footerWrap.classList.add('hidden');
+        ind1.className = 'flex items-center gap-1.5 text-green-700';
+        ind1.querySelector('span').className = 'w-5 h-5 rounded-full bg-green-600 text-white flex items-center justify-center text-[11px]';
+        ind2.className = 'flex items-center gap-1.5 text-green-700';
+        ind2.querySelector('span').className = 'w-5 h-5 rounded-full bg-green-600 text-white flex items-center justify-center text-[11px]';
+        subtitle.textContent = 'تم استلام بيانات طلبك بنجاح';
+      } else if (step === 2) {
+        footerWrap.classList.remove('hidden');
+        step2View.classList.remove('hidden');
+        footer2.classList.remove('hidden');
+        ind1.className = 'flex items-center gap-1.5 text-green-700';
+        ind1.querySelector('span').className = 'w-5 h-5 rounded-full bg-green-600 text-white flex items-center justify-center text-[11px]';
+        ind2.className = 'flex items-center gap-1.5 text-navy';
+        ind2.querySelector('span').className = 'w-5 h-5 rounded-full bg-navy text-white flex items-center justify-center text-[11px]';
+        subtitle.textContent = 'أدخل بياناتك لإتمام الطلب فورًا';
+        renderCheckoutSummary();
+      } else {
+        footerWrap.classList.remove('hidden');
+        step1View.classList.remove('hidden');
+        footer1.classList.remove('hidden');
+        ind1.className = 'flex items-center gap-1.5 text-navy';
+        ind1.querySelector('span').className = 'w-5 h-5 rounded-full bg-navy text-white flex items-center justify-center text-[11px]';
+        ind2.className = 'flex items-center gap-1.5 text-slate-400';
+        ind2.querySelector('span').className = 'w-5 h-5 rounded-full bg-slate-200 text-slate-500 flex items-center justify-center text-[11px]';
+        subtitle.textContent = 'أضف أجهزتك وأكمل بيانات التوصيل';
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function buyNow(productId) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p || isOutOfStock(p.status)) return;
+      const key = p.model ? `${p.name}|${p.model}` : p.name;
+      const existing = cart.find(i => i.key === key);
+      if (!existing) {
+        cart.push({
+          key,
+          id: p.id,
+          name: p.name,
+          model: p.model || '',
+          category: p.category || '',
+          brand: p.brand || '',
+          price: p.price,
+          image: p.image,
+          qty: 1
+        });
+        saveCart();
+      }
+      openCartDrawer();
+      setCartStep(2);
+    }
+
+    function renderCheckoutSummary() {
+      const box = document.getElementById('checkoutOrderSummary');
+      if (!box) return;
+      box.innerHTML = `<div class="font-bold text-navy mb-1.5">ملخص الأجهزة المطلوبة (${getCartCount()}):</div>` +
+        cart.map(i => `
+          <div class="flex items-center justify-between gap-2 text-slate-700">
+            <span class="truncate">${i.name} × ${i.qty}</span>
+            <span class="font-bold shrink-0">${formatEGP(i.price * i.qty)}</span>
+          </div>
+        `).join('');
+    }
+
+    function renderCart() {
+      const badge = document.getElementById('cartCountBadge');
+      const totalEl = document.getElementById('cartTotalPrice');
+      const container = document.getElementById('cartStepItems');
+      const goBtn = document.getElementById('goToCheckoutBtn');
+      const clearBtn = document.getElementById('clearCartBtn');
+
+      const count = getCartCount();
+      if (badge) badge.textContent = count;
+      if (totalEl) totalEl.textContent = formatEGP(getCartTotal());
+      if (goBtn) goBtn.disabled = cart.length === 0;
+      if (clearBtn) clearBtn.classList.toggle('hidden', cart.length === 0);
+
+      if (!container) return;
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+            <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mb-3">
+              <i data-lucide="shopping-bag" class="w-8 h-8"></i>
+            </div>
+            <h4 class="font-bold text-navy text-base mb-1">السلة فارغة حاليًا</h4>
+            <p class="text-xs text-slate-500">اختر التكييف أو الجهاز الذي تريده واضغط «أضف للسلة».</p>
+          </div>
+        `;
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = cart.map(item => {
+        const isAC = String(item.category || '').includes('تكييف');
+        const safeKey = item.key.replace(/"/g, '&quot;');
+        return `
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex gap-3">
+            <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-lg object-cover bg-white border border-slate-200 shrink-0" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-bold text-navy text-xs sm:text-sm leading-snug line-clamp-2">${item.name}</h4>
+                <button type="button" data-remove-cart="${safeKey}" aria-label="حذف المنتج"
+                        class="text-slate-400 hover:text-red-600 shrink-0 p-0.5">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="text-[11px] font-semibold mt-0.5 ${isAC ? 'text-blue-700' : 'text-amber-700'}">
+                ${isAC ? 'توريد وتركيب فني للتكييف' : 'بيع وتوصيل فقط (بدون تركيب)'}
+              </div>
+              <div class="flex items-center justify-between mt-2">
+                <div class="inline-flex items-center border border-slate-200 bg-white rounded-lg overflow-hidden">
+                  <button type="button" data-qty-minus="${safeKey}" class="w-7 h-7 flex items-center justify-center text-navy hover:bg-slate-100 font-bold">-</button>
+                  <span class="px-2.5 text-xs font-black text-navy">${item.qty}</span>
+                  <button type="button" data-qty-plus="${safeKey}" class="w-7 h-7 flex items-center justify-center text-navy hover:bg-slate-100 font-bold">+</button>
+                </div>
+                <span class="text-sm font-black text-navy">${formatEGP(item.price * item.qty)}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openCartDrawer() {
+      renderCart();
+      document.getElementById('cartOverlay').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cartOverlay').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function buildCartOrderWhatsappMessage(cust) {
+      const lines = cart.map((item, idx) => {
+        const isAC = String(item.category || '').includes('تكييف');
+        const service = isAC ? 'توريد وتركيب فني' : 'بيع وتوصيل فقط';
+        const modelStr = item.model ? ` (${item.model})` : '';
+        return `${idx + 1}) ${item.name}${modelStr}\n   الكمية: ${item.qty} | السعر: ${formatEGP(item.price * item.qty)} | الخدمة: ${service}`;
+      }).join('\n');
+
+      const notesLine = cust.notes ? `\n- ملاحظات: ${cust.notes}` : '';
+      return `طلب جديد من موقع ${STORE_CONFIG.companyName}\n\n📦 المنتجات المطلوبة:\n${lines}\n\n💰 الإجمالي التقديري (كاش): ${formatEGP(getCartTotal())}\n\n👤 بيانات العميل:\n- الاسم: ${cust.name}\n- رقم الموبايل: ${cust.phone}\n- المحافظة: ${cust.gov}\n- العنوان: ${cust.address}${notesLine}\n\nيرجى تأكيد التوافر وموعد التوصيل.`;
+    }
+
     // Event Listeners
     document.addEventListener('DOMContentLoaded', () => {
       initStaticLinks();
       populateDynamicFilters();
       renderProducts();
+      renderCart();
       if (window.lucide) lucide.createIcons();
 
       // تشغيل الجلب المباشر من Google Sheets إذا كان الرابط مضافًا
@@ -1187,22 +1560,167 @@
       document.getElementById('resetFiltersBtn').addEventListener('click', resetAllFilters);
       document.getElementById('emptyResetBtn').addEventListener('click', resetAllFilters);
 
-      // Product grid delegation (modal)
+      // Product grid delegation (add to cart & modal)
       document.getElementById('productsGrid').addEventListener('click', (e) => {
+        const buyBtn = e.target.closest('[data-buy-now]');
+        if (buyBtn) {
+          buyNow(buyBtn.dataset.buyNow);
+          return;
+        }
+        const addBtn = e.target.closest('[data-add-cart]');
+        if (addBtn) {
+          addToCart(addBtn.dataset.addCart);
+          return;
+        }
         const modalTrigger = e.target.closest('[data-open-modal]');
         if (modalTrigger) {
           openProductModal(modalTrigger.dataset.openModal);
         }
       });
 
+      // Modal Buy Now & Add to Cart
+      document.getElementById('modalBuyNowBtn').addEventListener('click', () => {
+        if (state.modalProductId) {
+          const id = state.modalProductId;
+          closeProductModal();
+          buyNow(id);
+        }
+      });
+      document.getElementById('modalAddToCartBtn').addEventListener('click', () => {
+        if (state.modalProductId) {
+          addToCart(state.modalProductId);
+          closeProductModal();
+        }
+      });
+      document.getElementById('successContinueBtn').addEventListener('click', () => {
+        closeCartDrawer();
+        setCartStep(1);
+      });
+
+      // Cart Drawer Events
+      document.getElementById('openCartBtn').addEventListener('click', () => { openCartDrawer(); if (!document.getElementById('cartStepSuccess').classList.contains('hidden')) setCartStep(1); });
+      document.getElementById('closeCartBtn').addEventListener('click', closeCartDrawer);
+      document.getElementById('cartOverlay').addEventListener('click', (e) => {
+        if (e.target.id === 'cartOverlay') closeCartDrawer();
+      });
+      document.getElementById('goToCheckoutBtn').addEventListener('click', () => {
+        if (cart.length > 0) setCartStep(2);
+      });
+      document.getElementById('backToCartBtn').addEventListener('click', () => setCartStep(1));
+      document.getElementById('clearCartBtn').addEventListener('click', () => {
+        clearCart();
+        showToast('تم تفريغ السلة');
+      });
+
+      document.getElementById('cartStepItems').addEventListener('click', (e) => {
+        const plus = e.target.closest('[data-qty-plus]');
+        if (plus) return changeCartQty(plus.dataset.qtyPlus, 1);
+        const minus = e.target.closest('[data-qty-minus]');
+        if (minus) return changeCartQty(minus.dataset.qtyMinus, -1);
+        const rem = e.target.closest('[data-remove-cart]');
+        if (rem) return removeFromCart(rem.dataset.removeCart);
+      });
+
+      document.getElementById('checkoutForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const errBox = document.getElementById('checkoutError');
+        const submitBtn = document.getElementById('submitOrderBtn');
+        const submitText = document.getElementById('submitOrderText');
+
+        const name = document.getElementById('custName').value.trim();
+        const phone = document.getElementById('custPhone').value.trim();
+        const gov = document.getElementById('custGov').value.trim();
+        const address = document.getElementById('custAddress').value.trim();
+        const notes = document.getElementById('custNotes').value.trim();
+
+        if (!name || !phone || !gov || !address) {
+          errBox.textContent = 'يرجى إكمال جميع الحقول المطلوبة (الاسم، رقم الموبايل، المحافظة، العنوان).';
+          errBox.classList.remove('hidden');
+          return;
+        }
+        if (cart.length === 0) {
+          errBox.textContent = 'السلة فارغة، يرجى إضافة منتج أولًا.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+
+        errBox.classList.add('hidden');
+        const orderId = 'SF-' + Math.floor(1000 + Math.random() * 9000);
+        const total = getCartTotal();
+        const itemsSnapshot = cart.map(i => ({
+          name: i.name,
+          model: i.model,
+          category: i.category,
+          qty: i.qty,
+          price: i.price,
+          subtotal: i.price * i.qty
+        }));
+        const waMsg = buildCartOrderWhatsappMessage({ name, phone, gov, address, notes });
+
+        const endpoint = (STORE_CONFIG.orderEndpointUrl || '').trim();
+        let sentAutomatically = false;
+
+        submitBtn.disabled = true;
+        submitText.textContent = 'جاري تسجيل الطلب...';
+
+        if (endpoint) {
+          try {
+            await fetch(endpoint, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify({
+                orderId,
+                createdAt: new Date().toLocaleString('ar-EG'),
+                customerName: name,
+                customerPhone: phone,
+                governorate: gov,
+                address,
+                notes,
+                totalEGP: total,
+                itemsText: itemsSnapshot.map(i => `${i.name} × ${i.qty} (${i.subtotal} ج.م)`).join(' | '),
+                items: itemsSnapshot
+              })
+            });
+            sentAutomatically = true;
+          } catch (err) {
+            sentAutomatically = false;
+          }
+        }
+
+        // عرض شاشة التأكيد داخل الموقع بدون إجبار العميل على فتح واتساب
+        document.getElementById('successOrderNumber').textContent = `رقم الطلب: ${orderId}`;
+        document.getElementById('successOrderSubtitle').textContent = endpoint && sentAutomatically
+          ? 'تم إرسال طلبك تلقائيًا إلى إدارة شركة الصفا. سنتواصل معك قريبًا على رقمك لتأكيد التوصيل أو التركيب.'
+          : 'تم تسجيل بيانات طلبك في هذه المعاينة. (فعّل رابط استقبال الطلبات orderEndpointUrl لتصل كل الطلبات تلقائيًا بدون فتح واتساب.)';
+
+        document.getElementById('successOrderBox').innerHTML = `
+          <div><strong>الاسم:</strong> ${name}</div>
+          <div><strong>الموبايل:</strong> <span dir="ltr">${phone}</span></div>
+          <div><strong>المحافظة:</strong> ${gov}</div>
+          <div><strong>العنوان:</strong> ${address}</div>
+          <div class="pt-1.5 border-t border-slate-200"><strong>الإجمالي (كاش):</strong> ${formatEGP(total)}</div>
+        `;
+        document.getElementById('successOptionalWaBtn').href = buildWhatsappUrl(waMsg);
+
+        // تفريغ السلة وإعادة ضبط النموذج
+        cart = [];
+        saveCart();
+        renderCart();
+        document.getElementById('checkoutForm').reset();
+
+        submitBtn.disabled = false;
+        submitText.textContent = 'تأكيد الطلب الآن';
+        setCartStep(3);
+      });
+
       // Modal events
       document.getElementById('closeModalBtn').addEventListener('click', closeProductModal);
-      document.getElementById('modalCloseFooterBtn').addEventListener('click', closeProductModal);
       document.getElementById('productModal').addEventListener('click', (e) => {
         if (e.target.id === 'productModal') closeProductModal();
       });
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeProductModal();
+        if (e.key === 'Escape') { closeProductModal(); closeCartDrawer(); }
       });
     });
   </script>
